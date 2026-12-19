@@ -1,11 +1,11 @@
 :root {
-  --bg: #08080f;
-  --surface: #13131f;
-  --raised: #1c1c2b;
-  --border: #272739;
-  --text: #f4f4fa;
-  --muted: #9a9ab3;
-  --faint: #6e6e88;
+  --bg: #111827;
+  --surface: #1f2937;
+  --raised: #283548;
+  --border: #374151;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --faint: #6b7280;
   --accent: #7c5cff;
   --accent2: #3dd6f5;
   --success: #34d399;
@@ -37,7 +37,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent2); outli
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(8, 8, 15, 0.82);
+  background: rgba(17, 24, 39, 0.82);
   backdrop-filter: saturate(160%) blur(14px);
   -webkit-backdrop-filter: saturate(160%) blur(14px);
   border-bottom: 1px solid var(--border);
@@ -135,7 +135,7 @@ section { padding: 72px 0; }
 .legal .updated { color: var(--faint); margin: 0 0 32px; font-size: 15px; }
 .legal h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing: -0.3px; }
 .legal h3 { font-size: 17px; margin: 24px 0 6px; }
-.legal p, .legal li { color: #cfcfe0; }
+.legal p, .legal li { color: #d1d5db; }
 .legal ul { padding-left: 22px; }
 .legal li { margin: 6px 0; }
 .summary-box { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 12px; padding: 18px 22px; }
